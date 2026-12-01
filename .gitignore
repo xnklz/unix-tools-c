@@ -1,0 +1,4 @@
+muur/muur
+*.o
+a.out
+muur/main
